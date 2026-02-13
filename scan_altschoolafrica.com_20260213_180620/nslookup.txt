@@ -1,0 +1,43 @@
+===== A Record =====
+Server:		192.168.88.1
+Address:	192.168.88.1#53
+
+Non-authoritative answer:
+Name:	altschoolafrica.com
+Address: 172.67.210.81
+Name:	altschoolafrica.com
+Address: 104.21.37.155
+Name:	altschoolafrica.com
+Address: 2606:4700:3033::6815:259b
+Name:	altschoolafrica.com
+Address: 2606:4700:3033::ac43:d251
+
+
+===== MX Record =====
+Server:		192.168.88.1
+Address:	192.168.88.1#53
+
+Non-authoritative answer:
+altschoolafrica.com	mail exchanger = 5 alt1.aspmx.l.google.com.
+altschoolafrica.com	mail exchanger = 5 alt2.aspmx.l.google.com.
+altschoolafrica.com	mail exchanger = 1 aspmx.l.google.com.
+altschoolafrica.com	mail exchanger = 10 alt3.aspmx.l.google.com.
+altschoolafrica.com	mail exchanger = 10 alt4.aspmx.l.google.com.
+
+Authoritative answers can be found from:
+altschoolafrica.com	nameserver = norah.ns.cloudflare.com.
+altschoolafrica.com	nameserver = michael.ns.cloudflare.com.
+
+
+===== NS Record =====
+Server:		192.168.88.1
+Address:	192.168.88.1#53
+
+Non-authoritative answer:
+altschoolafrica.com	nameserver = michael.ns.cloudflare.com.
+altschoolafrica.com	nameserver = norah.ns.cloudflare.com.
+
+Authoritative answers can be found from:
+altschoolafrica.com	nameserver = norah.ns.cloudflare.com.
+altschoolafrica.com	nameserver = michael.ns.cloudflare.com.
+
